@@ -15,11 +15,13 @@
     "moduleResolution": "bundler",
     "allowImportingTsExtensions": true,
     "jsx": "react-jsx",
-    
+
     "strict": true,
     "allowJs": true,
     "checkJs": false,
-    
+
+    "resolveJsonModule": true,
+
     // "types": [],
     // For nodejs:
 
@@ -30,11 +32,11 @@
     // "sourceMap": true,
     // "declaration": true,
     // "declarationMap": true,
-    
+
     // Stricter Typechecking Options
     // "noUncheckedIndexedAccess": true,
     // "exactOptionalPropertyTypes": true,
-    
+
     // Style Options
     // "noImplicitReturns": true,
     // "noImplicitOverride": true,
@@ -42,14 +44,14 @@
     // "noUnusedParameters": true,
     // "noFallthroughCasesInSwitch": true,
     // "noPropertyAccessFromIndexSignature": true,
-    
+
     // Recommended Options
     "noEmit": true,
     "isolatedModules": true,
     "verbatimModuleSyntax": true,
     "moduleDetection": "force",
     "skipLibCheck": true,
-    "noUncheckedSideEffectImports": true,
+    "noUncheckedSideEffectImports": true
   },
-  "include": ["src"],
+  "include": ["src"]
 }
