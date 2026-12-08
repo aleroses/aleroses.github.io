@@ -28,12 +28,28 @@ Las notas largas, por si quieres el porqué de cada opción:
 | [05-labLinks.md](05-labLinks.md) | La forma `{ name, url }` y una lista `readonly` |
 | [06-skills.md](06-skills.md) | `"stroke"` o `"fill"`, y el icono como componente |
 
-## Fase 2 — ahora
+## Fase 2 — cerrada
+
+El hook `useAnimatedIcons.ts` pasa el typecheck. Para repasar: [resumen-fase-2.md](resumen-fase-2.md). La nota larga es [07-useAnimatedIcons.md](07-useAnimatedIcons.md).
+
+## Fase 3 — ahora
+
+El contexto y `messages.ts` ya están. Falta corregir lo que señala [revision-fase-3.md](revision-fase-3.md). Cuando `npm run typecheck` quede sin errores, se estudia [resumen-fase-3.md](resumen-fase-3.md).
 
 | Nota | Qué haces tú |
 | --- | --- |
-| [07-useAnimatedIcons.md](07-useAnimatedIcons.md) | Pasar el hook a `.ts` y decirle qué lista recibe |
-| [resumen-fase-2.md](resumen-fase-2.md) | Lo que hay que recordar al terminar |
+| [08-contexto-idioma.md](08-contexto-idioma.md) | Tipar el contexto, el provider y el filtro de `localStorage` |
+| [09-claves-de-traduccion.md](09-claves-de-traduccion.md) | Avisar si al español le falta una clave del inglés |
+| [revision-fase-3.md](revision-fase-3.md) | Corregir el comentario, el filtro de `localStorage` y `closure` |
+
+## Fase 4 — cuando la 3 esté en verde
+
+| Nota | Qué haces tú |
+| --- | --- |
+| [10-lab-link.md](10-lab-link.md) | Props obligatorias, opcionales, y un icono como prop |
+| [11-social-media-y-lab-card.md](11-social-media-y-lab-card.md) | `SocialMedia` sin props, y `LabCard` con tres textos |
+| [12-clic-y-children.md](12-clic-y-children.md) | El clic del idioma, `Navbar`, `Header` y `children` del fondo |
+| [resumen-fase-4.md](resumen-fase-4.md) | Lo que hay que recordar al terminar |
 
 ## Cómo usarlas
 
